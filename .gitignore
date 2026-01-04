@@ -1,0 +1,18 @@
+# Dotfiles management directories (created by installer)
+.dotfiles
+.dotfiles-backup
+.dotfiles-worktree
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor directories
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*~
