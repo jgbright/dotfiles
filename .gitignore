@@ -9,10 +9,15 @@ Thumbs.db
 Desktop.ini
 
 # Editor directories
-.vscode/
+.vscode/*
+!.vscode/tasks.json
 .idea/
 
 # Temporary files
 *.tmp
 *.temp
 *~
+
+# Sandbox test logs (generated, not committed)
+sandbox/logs/*
+!sandbox/logs/.gitkeep
